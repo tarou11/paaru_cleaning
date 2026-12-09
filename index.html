@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>パールクリーニング ダイイチ白樺店｜帯広市白樺のクリーニング店</title>
+<meta name="claude:search" content="帯広市白樺のダイイチ内にあるクリーニング店「パールクリーニング ダイイチ白樺店」のランディングページ。店舗情報、サービス、口コミ、地図を掲載。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #5b6b70;
+    --line: #cfdde0;
+    --bg: #f7fafb;
+    --mincho: "Noto Serif JP", "Yu Mincho", "游明朝", serif;
+    --gothic: "Noto Sans JP", "Hiragino Sans", "Meiryo", sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--gothic);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 2;
+    letter-spacing: 0.06em;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  /* FV */
+  .fv {
+    position: relative;
+    height: 100vh;
+    height: 100svh;
+    min-height: 620px;
+    background: #cfe3e8 url("images/fv-bg.jpg") center / cover no-repeat;
+    overflow: hidden;
+  }
+  .fv-brand {
+    position: absolute;
+    top: 64px; left: 5vw;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    line-height: 2;
+    z-index: 2;
+  }
+  .fv-brand span { display: block; margin-top: 12px; font-size: 11px; letter-spacing: 0.3em; }
+  .fv-copy {
+    position: absolute;
+    top: 64px; left: 12vw;
+    writing-mode: vertical-rl;
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(28px, 3.2vw, 46px);
+    line-height: 2.2;
+    letter-spacing: 0.22em;
+    white-space: nowrap;
+    z-index: 2;
+  }
+  .fv-bottom {
+    position: absolute;
+    top: 64px;
+    left: 28vw;
+    bottom: auto;
+    text-align: left;
+    z-index: 2;
+  }
+  .fv-intro {
+    font-size: clamp(13px, 1.1vw, 15px);
+    line-height: 2.2;
+    letter-spacing: 0.06em;
+    max-width: 30em;
+    margin-bottom: 36px;
+  }
+
+  /* Button */
+  .btn {
+    display: inline-block;
+    min-width: 240px;
+    padding: 18px 40px;
+    background: #000;
+    color: #fff;
+    font-family: var(--mincho);
+    font-size: 15px;
+    letter-spacing: 0.2em;
+    text-align: center;
+    border: 1px solid #000;
+    border-radius: 0;
+    transition: background-color .5s ease, color .5s ease, letter-spacing .5s ease, transform .5s ease;
+  }
+  .btn:hover { background: #fff; color: #000; letter-spacing: 0.28em; transform: translateY(-2px); }
+  .btn-light { background: transparent; color: var(--ink); border-color: var(--ink); }
+  .btn-light:hover { background: var(--ink); color: #fff; }
+
+  /* Sections */
+  section { padding: 180px 8vw; }
+  .sec-label { font-family: var(--mincho); font-size: 12px; letter-spacing: 0.4em; color: var(--sub); margin-bottom: 24px; }
+  .sec-title {
+    font-family: var(--mincho);
+    font-weight: 400;
+    font-size: clamp(24px, 2.6vw, 36px);
+    line-height: 1.8;
+    letter-spacing: 0.14em;
+    margin-bottom: 40px;
+  }
+  .sec-text { font-size: 15px; line-height: 2.4; color: var(--sub); max-width: 520px; }
+  .center { text-align: center; }
+
+  .split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 9vw; align-items: center; }
+  .split.reverse { grid-template-columns: 0.9fr 1.1fr; }
+  .split.reverse .split-img { order: -1; }
+  .split-img img { width: 100%; height: 560px; object-fit: cover; }
+
+  .intro { background: #fff; }
+  .strength-list { margin-top: 40px; display: grid; gap: 28px; }
+  .strength-list li { list-style: none; padding-top: 24px; border-top: 1px solid var(--line); font-size: 15px; line-height: 2.2; color: var(--sub); }
+  .strength-list strong { display: block; font-family: var(--mincho); font-weight: 400; font-size: 18px; color: var(--ink); letter-spacing: 0.12em; margin-bottom: 8px; }
+
+  .history { background: #fff; }
+  .badge { display: inline-block; font-size: 12px; letter-spacing: 0.3em; color: var(--sub); border: 1px solid var(--line); padding: 6px 16px; margin-bottom: 24px; }
+
+  .proposal { background: var(--bg); }
+  .proposal-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+  .proposal-box { margin-top: 40px; padding: 56px; border: 1px solid var(--line); background: #fff; text-align: left; }
+  .proposal-box h3 { font-family: var(--mincho); font-weight: 400; font-size: 22px; letter-spacing: 0.12em; line-height: 1.9; margin-bottom: 24px; text-align: center; }
+  .proposal-box p { font-size: 15px; color: var(--sub); line-height: 2.3; }
+  .proposal-box ul { margin-top: 24px; padding: 0; }
+  .proposal-box li { list-style: none; font-size: 15px; color: var(--sub); padding: 12px 0; border-bottom: 1px dotted var(--line); }
+
+  .reviews { background: var(--bg); }
+  .review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 60px; }
+  .review { background: #fff; padding: 48px 44px; border: 1px solid var(--line); }
+  .stars { letter-spacing: 0.2em; font-size: 14px; margin-bottom: 20px; }
+  .review p { font-family: var(--mincho); font-size: 16px; line-height: 2.2; letter-spacing: 0.08em; }
+
+  .info { background: #fff; }
+  .info-table { width: 100%; max-width: 760px; margin: 40px auto 0; border-collapse: collapse; }
+  .info-table th, .info-table td { padding: 22px 16px; border-bottom: 1px solid var(--line); text-align: left; font-size: 15px; vertical-align: top; }
+  .info-table th { width: 180px; font-family: var(--mincho); font-weight: 400; color: var(--sub); letter-spacing: 0.12em; }
+  .info-table a { border-bottom: 1px solid var(--line); transition: color .4s ease, border-color .4s ease; }
+  .info-table a:hover { color: var(--sub); border-color: var(--ink); }
+
+  .map-wrap { margin-top: 80px; }
+  .map-wrap iframe { width: 100%; height: 460px; display: block; }
+  .map-action { margin-top: 28px; text-align: center; }
+
+  footer { padding: 56px 8vw; text-align: center; font-family: var(--mincho); font-size: 12px; letter-spacing: 0.3em; color: var(--sub); background: var(--bg); border-top: 1px solid var(--line); }
+
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1.2s ease, transform 1.2s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  /* 文章の改行：手動の改行は使わず、語句の途中で切れないように自然に折り返す */
+  .fv-intro br, .sec-text br, .strength-list li br, .timeline br, .proposal-box p br, .review p br {
+    display: none;
+  }
+  .fv-intro, .sec-text, .strength-list li, .timeline li, .proposal-box p, .proposal-box li, .review p {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+  }
+  .story-text { max-width: 620px; }
+  .story-text .ln { display: block; }
+  .sec-title { text-wrap: balance; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    section { padding: 120px 7vw; }
+    .split, .split.reverse { grid-template-columns: 1fr; gap: 48px; }
+    .split.reverse .split-img { order: 0; }
+    .split-img img { height: 380px; }
+    .review-grid { grid-template-columns: 1fr; }
+    .proposal-box { padding: 40px 28px; }
+  }
+  @media (max-width: 640px) {
+    .fv-brand { top: 40px; left: 4vw; font-size: 11px; }
+    .fv-brand span { font-size: 10px; }
+    .fv-copy { top: 40px; left: 13vw; font-size: 26px; line-height: 2; letter-spacing: 0.16em; }
+    .fv-bottom { right: 6vw; bottom: 48px; }
+    .fv-intro { font-size: 12px; line-height: 2; margin-bottom: 24px; }
+    .btn { min-width: 200px; padding: 16px 24px; font-size: 14px; }
+    .info-table th { width: 110px; font-size: 14px; }
+    .info-table td { font-size: 14px; }
+    .map-wrap iframe { height: 320px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="fv">
+  <div class="fv-brand">
+    パールクリーニング
+    <span>ダイイチ白樺店</span>
+  </div>
+  <h1 class="fv-copy">一点一点、<br>丁寧に仕上げて。</h1>
+  <div class="fv-bottom">
+    <p class="fv-intro">
+      創業82年の歴史をもつ、帯広・十勝のクリーニング店。<br>
+      衣類や布団、革製品まで、高い技術力で一点ずつ丁寧に仕上げます。<br>
+      即日対応も可能です。
+    </p>
+    <a href="#info" class="btn">店舗情報を見る</a>
+  </div>
+</div>
+
+<section class="intro">
+  <div class="split reveal">
+    <div>
+      <p class="sec-label">ABOUT</p>
+      <h2 class="sec-title">長く愛される<br>技術と信頼</h2>
+      <p class="sec-text">
+        帯広・十勝エリアで9店舗を展開し、地域の皆さまの衣類を預かり続けてきました。<br>
+        一点ずつ丁寧に仕上げる姿勢を大切にしています。
+      </p>
+      <ul class="strength-list">
+        <li><strong>高い技術力</strong>シミ抜きや汗抜きなど、確かな技術で衣類を仕上げます。</li>
+        <li><strong>即日対応</strong>衣類や布団など、幅広い品目に対応しています。</li>
+      </ul>
+    </div>
+    <div class="split-img">
+      <img src="images/section1.jpg" alt="パールクリーニング ダイイチ白樺店の店内" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="service">
+  <div class="split reverse reveal">
+    <div class="split-img">
+      <img src="images/section2.jpg" alt="クリーニングの仕上げ" loading="lazy">
+    </div>
+    <div>
+      <p class="sec-label">RECOMMENDED</p>
+      <span class="badge">一押しのサービス</span>
+      <h2 class="sec-title">アメリカ生まれの<br>ロイヤルトーンシステム</h2>
+      <p class="sec-text">
+        衣類や布団を含む幅広い品目に対応した高品質クリーニングです。<br>
+        「ロイヤルトーンシステム」により、皮革製品やデリケートな素材も美しく安全に仕上げます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="history">
+  <div class="split reveal">
+    <div>
+      <p class="sec-label">STORY</p>
+      <h2 class="sec-title">ダイイチの店舗で<br>暮らしに寄り添う</h2>
+      <p class="sec-text story-text">
+        <span class="ln">ダイイチは1958年に、株式会社帯広フードセンターとして設立されました。</span>
+        <span class="ln">地元帯広の若手経済人を中心に、</span>
+        <span class="ln">帯広初のセルフサービス方式のスーパーマーケットを開業したことが始まりです。</span>
+        <span class="ln">このクリーニング店は、その店舗の中にあります。</span>
+      </p>
+    </div>
+    <div class="split-img">
+      <img src="images/section3.jpg" alt="衣類の仕上がりイメージ" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="proposal">
+  <div class="proposal-inner reveal">
+    <p class="sec-label">PROPOSAL</p>
+    <h2 class="sec-title">有ればいいなと思う<br>サービス</h2>
+    <div class="proposal-box">
+      <h3>「ダイイチ買い出し連動」<br>仕上がり品お預かり・受渡ロッカー<br>（または店頭お取り置き延長）</h3>
+      <p>
+        ダイイチでのお買い物のついでに、仕上がった衣類を受け取れるサービスです。<br>
+        お預けした衣類の受け取りを、お買い物の時間に合わせて手軽に行えます。
+      </p>
+      <ul>
+        <li>お買い物のついでに受け取り</li>
+        <li>受渡ロッカーでの受け取り</li>
+        <li>店頭でのお取り置き期間の延長</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="reveal center">
+    <p class="sec-label">VOICE</p>
+    <h2 class="sec-title">お客さまの声</h2>
+  </div>
+  <div class="review-grid reveal">
+    <div class="review">
+      <p class="stars">★★★★★</p>
+      <p>シミ抜きや汗抜きなどの技術に信頼があります。</p>
+    </div>
+    <div class="review">
+      <p class="stars">★★★★★</p>
+      <p>一点一点大切に仕上げていただけます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="info" id="info">
+  <div class="reveal center">
+    <p class="sec-label">INFORMATION</p>
+    <h2 class="sec-title">店舗情報</h2>
+  </div>
+  <table class="info-table reveal">
+    <tr><th>店名</th><td>パールクリーニング ダイイチ白樺店</td></tr>
+    <tr><th>会社名</th><td>株式会社パールクリーニング</td></tr>
+    <tr><th>住所</th><td>北海道帯広市白樺16条西2丁目2-3</td></tr>
+    <tr><th>電話番号</th><td><a href="tel:0155363522">(0155) 36-3522</a></td></tr>
+    <tr><th>定休日</th><td>土曜日・日曜日・祝日・年末年始・お盆</td></tr>
+    <tr><th>HP</th><td><a href="https://pearlcleaning-tokachi.jp/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+    <tr><th>お問い合わせ</th><td><a href="https://www.pearl-cleaning.jp/contact" target="_blank" rel="noopener">お問い合わせフォーム</a></td></tr>
+    <tr><th>メール</th><td><a href="mailto:info@pearl-cleaning.jp">info@pearl-cleaning.jp</a></td></tr>
+  </table>
+  <div class="map-wrap reveal">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2921.792252890423!2d143.17010877564869!3d42.919422199580254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f739956618fbdcd%3A0xee673930ee5015aa!2z44OR44O844Or44Kv44Oq44O844OL44Oz44KwIOODgOOCpOOCpOODgeeZveaouuW6lw!5e0!3m2!1sja!2sjp!4v1796795236126!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <div class="map-action">
+      <a href="https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B8%AF%E5%BA%83%E5%B8%82%E7%99%BD%E6%A8%BA16%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE2-3" target="_blank" rel="noopener" class="btn btn-light">地図を開く</a>
+    </div>
+  </div>
+</section>
+
+<footer>© パールクリーニング ダイイチ白樺店</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
